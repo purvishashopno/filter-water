@@ -798,6 +798,11 @@ span {
     border: none;
 }
 
+.our a{
+    color: white;
+    text-decoration: none;
+}
+
 .client-say {
     display: flex;
     align-items: center;
