@@ -19,13 +19,21 @@ body {
 
 section {
     margin-bottom: 100px;
+    margin-top: 50px;
+}
+
+.mount{
+    background-image: url(images/waw.jpg);
+        background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 .overlay {
     background-color: transparent;
     background-image: linear-gradient(180deg, #C0E5FC 0%, #C0E5FC4D 100%);
     opacity: 1;
-    height: 925px;
+    height: 400px;
    
 }
 
@@ -215,7 +223,10 @@ a .dropdown-item:hover{
     display: flex;
     justify-content: center;
     width: 380px;
+    margin-top: 20px;
 }
+
+
 
 .fish {
     height: 240px;
@@ -235,6 +246,21 @@ a .dropdown-item:hover{
     background-repeat: no-repeat;
     margin-top: 15px;
 }
+
+@media (max-width: 1024px) {
+    .fish:before{
+             right: 57px;
+    }
+    
+}
+
+@media (max-width: 768px) {
+    .fish:before{
+             right: 15px;
+    }
+    
+}
+
 
 .fish img {
     width: 400px;
@@ -258,7 +284,7 @@ a .dropdown-item:hover{
 
 @media (max-width:320px) {
     .fish img {
-        width: 295px;
+        width: 340px;
     }
 }
 
@@ -274,12 +300,20 @@ a .dropdown-item:hover{
 
 @media (max-width:1024px) {
     .blog-contant {
-        margin-left: 1px;
-        width: auto;
+       width: 295px;
         padding: 20px;
     }
 
 }
+
+@media (max-width:768px) {
+    .blog-contant {
+       width: 340px;
+        padding: 20px;
+    }
+
+}
+
 
 .entry {
     margin-bottom: 16px;

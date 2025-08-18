@@ -19,13 +19,21 @@ body {
 
 section {
     margin-bottom: 100px;
+    margin-top: 50px;
+}
+
+.mount{
+    background-image: url(images/waw.jpg);
+        background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 .overlay {
     background-color: transparent;
     background-image: linear-gradient(180deg, #C0E5FC 0%, #C0E5FC4D 100%);
     opacity: 1;
-    height: 925px;
+    height: 400px;
    
 }
 
@@ -219,7 +227,7 @@ a .dropdown-item:hover{
     line-height: 61px;
     letter-spacing: 1px;
     margin-bottom: 12px;
-    margin-top: 48px;
+    /* margin-top: 48px; */
 }
 .all{
      box-shadow: 0 0px 3px rgba(0, 0, 0, 0.20);
@@ -227,6 +235,13 @@ a .dropdown-item:hover{
         padding: 48px 48px 32px 48px;
         margin: 10px;
 
+}
+
+@media (max-width:768px) {
+    .all{
+        width: 100%;
+    }
+    
 }
 
 /* .head{
@@ -274,8 +289,8 @@ a .dropdown-item:hover{
 }
 
 .opening{
-    margin-top: 20px;
-    padding: 48px 48px 32px 48px;
+    /* margin-top: 20px; */
+    padding: 8px 48px 8px 48px;
          box-shadow: 0 0px 3px rgba(0, 0, 0, 0.20);
 }
 
@@ -410,6 +425,59 @@ button:hover {
 .wave img {
     max-height: 10px;
 }
+
+
+iframe{
+    width: 1300px;
+    height: 600px;
+}
+
+@media (max-width:1024px) {
+    
+   iframe{
+    width: 1000px;
+    height: 500px;
+}
+    
+}
+
+@media (max-width:768px) {
+    
+   iframe{
+    width: 700px;
+    height: 400px;
+}
+    
+}
+
+@media (max-width:425px) {
+    
+   iframe{
+    width: 400px;
+    height: 300px;
+}
+    
+}
+
+@media (max-width:375px) {
+    
+   iframe{
+    width: 350px;
+    height: 300px;
+}
+    
+}
+
+@media (max-width:320px) {
+    
+   iframe{
+    width: 300px;
+    height: 300px;
+}
+    
+}
+
+
 /* 
 .add p a{
    font-family: inherit;
@@ -429,8 +497,10 @@ button:hover {
   display: flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
   color: #379eff;
   margin-bottom: 16px;
+
 }
 
 /* new */

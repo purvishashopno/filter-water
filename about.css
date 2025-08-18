@@ -19,13 +19,21 @@ body {
 
 section {
     margin-bottom: 100px;
+    margin-top: 50px;
+}
+
+.mount{
+    background-image: url(images/waw.jpg);
+        background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 .overlay {
     background-color: transparent;
     background-image: linear-gradient(180deg, #C0E5FC 0%, #C0E5FC4D 100%);
     opacity: 1;
-    height: 925px;
+    height: 400px;
    
 }
 
@@ -267,11 +275,13 @@ a .dropdown-item:hover{
     
 }
 
-.water{
+.water-text{
     margin-bottom: 20px;
+    /* display: flex;
+    align-items: center; */
 }
 
-.water h2{
+.water-text h2{
     font-size: 36px;
     font-weight: 600;
     letter-spacing: 1px;
@@ -358,7 +368,7 @@ a .dropdown-item:hover{
 }
 
 .widget h2 {
-    margin-top: 48px;
+    /* margin-top: 48px; */
     margin-bottom: 12px;
     display: flex;
     align-items: center;
@@ -615,7 +625,7 @@ a .dropdown-item:hover{
 
 .video{
     padding: 30px;
-    margin-top: 56px;
+    /* margin-top: 56px; */
     display: flex;
     align-items: center;
     justify-content: center;
@@ -681,7 +691,7 @@ a .dropdown-item:hover{
 }
 
 .water-extract {
-    margin-top: 48px;
+    /* margin-top: 48px; */
     margin-bottom: 12px;
     padding-top: 30px;
 }
